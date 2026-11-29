@@ -179,7 +179,7 @@
   <div class="app-header">
     <div>
       <h1>Derek's VO Audition Tracker</h1>
-      <div class="subtitle">Voices.com · Voice123 · CastVoices · Direct</div>
+      <div class="subtitle">Voices.com · Backstage · Voice123 · Direct</div>
     </div>
     <div class="status-wrap">
       <span id="status-dot"></span>
@@ -286,6 +286,8 @@
             <option>Movie Trailers</option>
             <option>Telephone</option>
             <option>Voice Assistant</option>
+            <option>User-Generated Content</option>
+            <option>On-Screen Role</option>
           </select>
         </div>
         <div class="form-group"><label>Usage</label>
@@ -312,6 +314,7 @@
             <optgroup label="Non-Broadcast">
               <option>Non-Broadcast - In Perpetuity</option>
               <option>Live Event</option>
+              <option>Independent Film</option>
             </optgroup>
           </select>
         </div>
@@ -319,7 +322,7 @@
       <div class="form-row">
         <div class="form-group"><label>Platform</label>
           <select id="f-platform">
-            <option>Voices.com</option><option>Voice123</option><option>CastVoices</option><option>Direct</option><option>Other</option>
+            <option>Voices.com</option><option>Backstage</option><option>Voice123</option><option>Direct</option><option>Other</option>
           </select>
         </div>
         <div class="form-group">
@@ -910,7 +913,7 @@ function renderCurrentShortlists(fd) {
   const countEl = document.getElementById("shortlist-count");
   if (countEl) countEl.textContent = shortlisted.length ? `(${shortlisted.length})` : "";
   if (!shortlisted.length) {
-    el.innerHTML = '<div class="empty">No active shortlists right now</div>';
+    el.innerHTML = '<div class="empty">No active shortlists right now - get to auditioning, dude!</div>';
     return;
   }
   const total = shortlisted.reduce((sum, d) => sum + Number(d.bid || 0), 0);
